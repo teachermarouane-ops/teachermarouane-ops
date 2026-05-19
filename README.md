@@ -27,8 +27,18 @@ A data-driven system to predict and schedule maintenance for a fleet of 44 indus
 
 🔗 [View Project](https://github.com/teachermarouane-ops/engine-maintenance-portfolio)
 
----
+--- 
+### 🧠 Project 2 — Smart Condition-Based Maintenance System (CBMS)
+An NLP-powered system that reads technician daily observations and automatically classifies them into actionable maintenance priorities.
 
+- ✅ Simulated 210 labeled technician statements
+- ✅ Built TF-IDF NLP classifier with 95% accuracy
+- ✅ Created recommendation engine for specific interventions
+- ✅ Built archive system for intervention history
+
+🔗 [View Project](https://github.com/teachermarouane-ops/cbms-nlp-classifier)
+
+---
 ## 📫 Connect with me
 - GitHub: [@teachermarouane-ops](https://github.com/teachermarouane-ops)
 
