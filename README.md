@@ -1,6 +1,6 @@
 #  Hi, I'm Marouane
 
-##  Data Science Student | ALX Program
+##  Data Scientist | ALX Program
 
 I'm a data science student passionate about using data to solve real operational problems. I combine SQL, Python, Machine Learning, and Business Intelligence to turn raw data into actionable insights.
 
