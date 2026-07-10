@@ -2,7 +2,7 @@
 
 ##  Data Scientist | ALX Program
 
-I'm a data science student passionate about using data to solve real operational problems. I combine SQL, Python, Machine Learning, and Business Intelligence to turn raw data into actionable insights.
+I'm a data science  passionate about using data to solve real operational problems. I combine SQL, Python, Machine Learning, and Business Intelligence to turn raw data into actionable insights.
 
 ---
 
@@ -39,8 +39,19 @@ An NLP-powered system that reads technician daily observations and automatically
 🔗 [View Project](https://github.com/teachermarouane-ops/cbms-nlp-classifier)
 
 ---
+###  Project 3 — Smart Documentation Retrieval System (SDRS)
+A bilingual (EN/FR) search engine that retrieves exact technical information from engine maintenance documentation instantly.
+
+- ✅ 28 technical documents indexed (EN + FR)
+- ✅ TF-IDF + Cosine Similarity search engine
+- ✅ Answers questions in English and French
+- ✅ Interactive search interface
+
+🔗 [View Project](https://github.com/teachermarouane-ops/sdrs-documentation-retrieval)
 ##  Connect with me
 - GitHub: [@teachermarouane-ops](https://github.com/teachermarouane-ops)
 
 ---
+
 *ALX Data Science Program — Portfolio Project 2026*
+
