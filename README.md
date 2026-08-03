@@ -1,6 +1,6 @@
 #  Hi, I'm Marouane
 
-##  Data Scientist | ALX ambassador
+##  Data Scientist 
 
 I'm a data science  passionate about using data to solve real operational problems. I combine SQL, Python, Machine Learning, and Business Intelligence to turn raw data into actionable insights.
 
@@ -15,9 +15,9 @@ I'm a data science  passionate about using data to solve real operational proble
 
 ---
 
-## 🚀 Featured Project
+##  Featured Project
 
-### 🔧 Smart Engine Maintenance System
+###  Smart Engine Maintenance System
 A data-driven system to predict and schedule maintenance for a fleet of 44 industrial engines.
 
 -  Built a SQLite database with 10 analytical SQL queries
@@ -42,10 +42,10 @@ An NLP-powered system that reads technician daily observations and automatically
 ###  Project 3 — Smart Documentation Retrieval System (SDRS)
 A bilingual (EN/FR) search engine that retrieves exact technical information from engine maintenance documentation instantly.
 
-- ✅ 28 technical documents indexed (EN + FR)
-- ✅ TF-IDF + Cosine Similarity search engine
-- ✅ Answers questions in English and French
-- ✅ Interactive search interface
+-  28 technical documents indexed (EN + FR)
+-  TF-IDF + Cosine Similarity search engine
+-  Answers questions in English and French
+-  Interactive search interface
 
 🔗 [View Project](https://github.com/teachermarouane-ops/sdrs-documentation-retrieval)
 ##  Connect with me
@@ -53,5 +53,5 @@ A bilingual (EN/FR) search engine that retrieves exact technical information fro
 
 ---
 
-*ALX Data Science Program — Portfolio Project 2026*
+*ALX Data Science  — Portfolio Project 2026*
 
