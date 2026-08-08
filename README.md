@@ -1,6 +1,6 @@
 #  Hi, I'm Marouane
 
-##  Data Scientist 
+##  Data Scientist and Data engineer
 
 I'm a data science  passionate about using data to solve real operational problems. I combine SQL, Python, Machine Learning, and Business Intelligence to turn raw data into actionable insights.
 
